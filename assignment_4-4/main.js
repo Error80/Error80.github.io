@@ -1,4 +1,6 @@
 // setup canvas
+const paragraph = document.querySelector("p");
+let ballCount = 0;
 
 const canvas = document.querySelector("canvas");
 const ctx = canvas.getContext("2d");
@@ -40,7 +42,7 @@ class Ball extends Shape{
 
   // function to create the ball
   draw() {
-    ctx.beginPath()
+    ctx.beginPath();
     ctx.fillStyle = this.color;
     ctx.arc(this.x, this.y, this.size, 0, 2 * Math.PI);
     ctx.fill();
@@ -113,7 +115,7 @@ class EvilCircle extends Shape {
   }
 
   draw() {
-    ctx.beginPath()
+    ctx.beginPath();
     ctx.strokeStyle = this.color;
     ctx.arc(this.x, this.y, this.size, 0, 2 * Math.PI);
     ctx.lineWidth = 3
@@ -148,6 +150,8 @@ class EvilCircle extends Shape {
 
         if (distance < this.size + ball.size) {
           ball.exists = false;
+          ballCount--;
+          paragraph.textContent = "Ball count: " + ballCount;
         }
       }
     }
@@ -173,6 +177,8 @@ while (balls.length < 25) {
   );
 
   balls.push(ball);
+  ballCount++;
+  paragraph.textContent = "Ball count: " + ballCount;
 }
 
 function loop() {
@@ -187,9 +193,9 @@ function loop() {
     }
   }
 
-  evilBall.draw()
-  evilBall.checkBounds()
-  evilBall.collisionDetect()
+  evilBall.draw();
+  evilBall.checkBounds();
+  evilBall.collisionDetect();
 
   requestAnimationFrame(loop);
 }
