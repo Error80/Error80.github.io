@@ -20,85 +20,96 @@
     <form>
       <h1>Facilities</h1>
 
-      <h2>Was the porridge</h2>
+      <fieldset>
+        <legend>Was the porridge</legend>
 
-      <input type="radio" id="porridge-hot" name="porridge" value="hot" checked>
-      <label for="porridge-hot">Too hot?</label>
-      
-      <input type="radio" id="porridge-cold" name="porridge" value="cold">
-      <label for="porridge-cold">Too cold?</label>
+        <input type="radio" id="porridge-hot" name="porridge" value="hot" checked>
+        <label for="porridge-hot">Too hot?</label>
+        
+        <input type="radio" id="porridge-cold" name="porridge" value="cold">
+        <label for="porridge-cold">Too cold?</label>
 
-      <input type="radio" id="porridge-right" name="porridge" value="right">
-      <label for="porridge-right">Just right?</label>
+        <input type="radio" id="porridge-right" name="porridge" value="right">
+        <label for="porridge-right">Just right?</label>
+      </fieldset>
 
-      <h2>Were the beds</h2>
+      <fieldset>
+        <legend>Were the beds</legend>
 
-      <input type="radio" id="bed-hard" name="bed" value="hard" checked>
-      <label for="bed-hard">Too hard?</label>
+        <input type="radio" id="bed-hard" name="bed" value="hard" checked>
+        <label for="bed-hard">Too hard?</label>
 
-      <input type="radio" id="bed-soft" name="bed" value="soft">
-      <label for="bed-soft">Too soft?</label>
+        <input type="radio" id="bed-soft" name="bed" value="soft">
+        <label for="bed-soft">Too soft?</label>
 
-      <input type="radio" id="bed-right" name="bed" value="right">
-      <label for="bed-right">Just right?</label>
+        <input type="radio" id="bed-right" name="bed" value="right">
+        <label for="bed-right">Just right?</label>
+      </fieldset>
 
+      <fieldset>
+        <h2>Describe the chairs (select all you agree with)</h2>
 
-      <h2>Describe the chairs (select all you agree with)</h2>
+        <input type="checkbox" id="chair-comfy" name="chair" value="comfy">
+        <label for="chair-comfy">Comfy</label>
 
-      <input type="checkbox" id="chair-comfy" name="chair" value="comfy">
-      <label for="chair-comfy">Comfy</label>
+        <input type="checkbox" id="chair-luxurious" name="chair" value="luxurious">
+        <label for="chair-luxurious">Luxurious</label>
 
-      <input type="checkbox" id="chair-luxurious" name="chair" value="luxurious">
-      <label for="chair-luxurious">Luxurious</label>
+        <input type="checkbox" id="chair-hi-tech" name="chair" value="hi-tech">
+        <label for="chair-hi-tech">Hi-tech</label>
 
-      <input type="checkbox" id="chair-hi-tech" name="chair" value="hi-tech">
-      <label for="chair-hi-tech">Hi-tech</label>
+        <input type="checkbox" id="chair-pretty" name="chair" value="pretty">
+        <label for="chair-pretty">Pretty</label>
 
-      <input type="checkbox" id="chair-pretty" name="chair" value="pretty">
-      <label for="chair-pretty">Pretty</label>
-
-      <input type="checkbox" id="chair-majestic" name="chair" value="majestic">
-      <label for="chair-majestic">Majestic</label>
-
+        <input type="checkbox" id="chair-majestic" name="chair" value="majestic">
+        <label for="chair-majestic">Majestic</label>
+      </fieldset>
 
       <h1>About your hosts</h1>
 
-      <label for="select-bear">Who's your favorite bear?</label><br/>
-      <select name="bear" id="select-bear">
-        <option value="papa-bear">Papa bear</option>
-        <option value="mama-bear">Mama bear</option>
-        <option value="junior">Junior</option>
-        <option value="dozer">Dozer</option>
-      </select><br/>
+      <fieldset>
 
-      <label for="select-greeting">Which greeting did you prefer?</label><br/>
-      <select name="greeting" id="select-greeting">
-        <option value="wave">Wave</option>
-        <option value="friendly-greeting">Friendly greeting</option>
-        <option value="growl">Growl</option>
-        <option value="claw">Claw marks in the door</option>
-      </select>
-      
+        <label for="select-bear">Who's your favorite bear?</label><br/>
+        <select name="bear" id="select-bear">
+          <option value="papa-bear">Papa bear</option>
+          <option value="mama-bear">Mama bear</option>
+          <option value="junior">Junior</option>
+          <option value="dozer">Dozer</option>
+        </select><br/>
 
-      --
+        <label for="select-greeting">Which greeting did you prefer?</label><br/>
+        <select name="greeting" id="select-greeting">
+          <option value="wave">Wave</option>
+          <option value="friendly-greeting">Friendly greeting</option>
+          <option value="growl">Growl</option>
+          <option value="claw">Claw marks in the door</option>
+        </select>
+      </fieldset>
 
-      Any other feedback?
+      <h1>Any other feedback?</h1>
 
-      Give us your comments
+      <fieldset>
 
-      --
+        <label for="feedback">Give us your comments</label>
+        <textarea name="feedback"></textarea>
+      </fieldset>
 
-      Your details
+      <h1>Your details</h1>
 
-      Name
-      Email
-      Phone
+      <fieldset>
 
-      --
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Name" required>
 
-      Submit
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="email@example.com" required>
 
-      --
+        <label for="phone">Phone</label>
+        <input type="number" id="phone", name="phone" placeholder="123 456 7890" required>
+      </fieldset>
+
+      <button type="submit">Submit</button>
+
     </form>
   </body>
 </html>
