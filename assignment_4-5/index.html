@@ -1,21 +1,19 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <title>Forms challenge</title>
     <link href="style.css" rel="stylesheet" />
-    <script defer src="index.js"></script>
   </head>
   <body>
-    We want your feedback!
+    <h1>We want your feedback!</h1>
 
-    <p>We're very excited that you visited the little house in the woods,
-    and we want to hear what you thought of it! Please fill in the below
+    <p>We're very excited that you visited the <a href="#">little house in the woods,</a> and we want to hear what you thought of it! Please fill in the below
     sections. You don't need to provide your name or contact details, but
-    if you do, we'll enter you into a prize draw where you'll have a chance
+    if you do, we'll enter you into a <a href="#">prize draw</a> where you'll have a chance
     to win prizes.</p>
 
-    --
+    <img src="images/woodland-strip.jpg" alt="">
 
     <form>
 
@@ -28,7 +26,7 @@
 
           <input type="radio" id="porridge-hot" name="porridge" value="hot" checked>
           <label for="porridge-hot">Too hot?</label>
-          
+
           <input type="radio" id="porridge-cold" name="porridge" value="cold">
           <label for="porridge-cold">Too cold?</label>
 
@@ -52,19 +50,19 @@
         <fieldset>
           <legend>Describe the chairs (select all you agree with)</legend>
 
-          <input type="checkbox" id="chair-comfy" name="chair" value="comfy">
+          <input type="checkbox" id="chair-comfy" name="chair[]" value="comfy">
           <label for="chair-comfy">Comfy</label>
 
-          <input type="checkbox" id="chair-luxurious" name="chair" value="luxurious">
+          <input type="checkbox" id="chair-luxurious" name="chair[]" value="luxurious">
           <label for="chair-luxurious">Luxurious</label>
 
-          <input type="checkbox" id="chair-hi-tech" name="chair" value="hi-tech">
+          <input type="checkbox" id="chair-hi-tech" name="chair[]" value="hi-tech">
           <label for="chair-hi-tech">Hi-tech</label>
 
-          <input type="checkbox" id="chair-pretty" name="chair" value="pretty">
+          <input type="checkbox" id="chair-pretty" name="chair[]" value="pretty">
           <label for="chair-pretty">Pretty</label>
 
-          <input type="checkbox" id="chair-majestic" name="chair" value="majestic">
+          <input type="checkbox" id="chair-majestic" name="chair[]" value="majestic">
           <label for="chair-majestic">Majestic</label>
         </fieldset>
 
@@ -74,63 +72,61 @@
 
         <h2>About your hosts</h2>
 
-        <fieldset>
+          <div class="separator">
+            <label for="select-bear">Who's your favorite bear?</label><br>
+            <select name="bear" id="select-bear">
+              <option value="papa-bear">Papa bear</option>
+              <option value="mama-bear">Mama bear</option>
+              <option value="junior">Junior</option>
+              <option value="dozer">Dozer</option>
+            </select>
+          </div>
 
-          <label for="select-bear">Who's your favorite bear?</label><br/>
-          <select name="bear" id="select-bear">
-            <option value="papa-bear">Papa bear</option>
-            <option value="mama-bear">Mama bear</option>
-            <option value="junior">Junior</option>
-            <option value="dozer">Dozer</option>
-          </select>
-        </fieldset>
-
-        <fieldset>
-
-          <label for="select-greeting">Which greeting did you prefer?</label><br/>
-          <select name="greeting" id="select-greeting">
-            <option value="wave">Wave</option>
-            <option value="friendly-greeting">Friendly greeting</option>
-            <option value="growl">Growl</option>
-            <option value="claw">Claw marks in the door</option>
-          </select>
-          
-        </fieldset>
+          <div class="separator">
+            <label for="select-greeting">Which greeting did you prefer?</label><br>
+            <select name="greeting" id="select-greeting">
+              <option value="wave">Wave</option>
+              <option value="friendly-greeting">Friendly greeting</option>
+              <option value="growl">Growl</option>
+              <option value="claw">Claw marks in the door</option>
+            </select>
+          </div>
 
       </div>
 
       <div class="form-section">
         <h2>Any other feedback?</h2>
 
-        <fieldset>
 
           <label for="feedback">Give us your comments</label>
-          <textarea name="feedback"></textarea>
-        </fieldset>        
+          <textarea name="feedback" id="feedback"></textarea>
+
       </div>
 
       <div class="form-section">
         <h2>Your details</h2>
-        
-        <fieldset>
 
-          <div class="seperator">
+
+          <div class="separator">
             <label for="name">Name</label>
-            <input type="text" id="name" name="name" placeholder="Name" required>
+            <input type="text" id="name" name="name" required>
           </div>
 
-          <div class="seperator">
+          <div class="separator">
             <label for="email">Email</label>
-            <input type="email" id="email" name="email" placeholder="email@example.com" required>
+            <input type="email" id="email" name="email" required>
           </div>
 
-          <div class="seperator">
+          <div class="separator">
             <label for="phone">Phone</label>
-            <input type="number" id="phone", name="phone" placeholder="123 456 7890" required>
+            <input type="number" id="phone" name="phone" required>
           </div>
-        </fieldset>
 
-        <button type="submit">Submit</button>   
+
+      </div>
+
+      <div class="form-section">
+        <button type="submit">Submit</button>
       </div>
 
     </form>
